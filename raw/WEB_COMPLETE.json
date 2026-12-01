@@ -1,0 +1,78 @@
+{
+  "api_base": "https://be.aryplus.tv",
+  "web": "https://aryplus.tv/",
+  "x_api_key_web": "ak_37515186786306625012043079404171",
+  "home_id": "669f5e353fe1bf91a6a4e273",
+  "live_channels": [
+    {
+      "title": "ARY Digital - Live Stream",
+      "id": "6613c6e55dc7c44b470f024a",
+      "type": "live",
+      "web": "https://aryplus.tv/live/6613c6e55dc7c44b470f024a",
+      "m3u8": "https://arydigitalm.aryzap.com/v1/0183ea2408f90b8ed5941a38bc72/018ad63a21f809831f17036fbae4/main.m3u8",
+      "probe_status": 200,
+      "hls_ok": true,
+      "head": "#EXTM3U | #EXT-X-VERSION:3 | #EXT-X-INDEPENDENT-SEGMENTS | #EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=3064000,CODECS=\"avc1.4d4028,mp4a.40.2\",RESOLUTION=1920x1080,FRAME-"
+    },
+    {
+      "title": "ARY News - Live Stream",
+      "id": "6613c6aa6777654b16d4e9e1",
+      "type": "live",
+      "web": "https://aryplus.tv/live/6613c6aa6777654b16d4e9e1",
+      "m3u8": "https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/main.m3u8",
+      "probe_status": 200,
+      "hls_ok": true,
+      "head": "#EXTM3U | #EXT-X-VERSION:3 | #EXT-X-INDEPENDENT-SEGMENTS | #EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=2448000,CODECS=\"avc1.4d4028,mp4a.40.2\",RESOLUTION=1920x1080,FRAME-"
+    },
+    {
+      "title": "ARY QTV - Live Stream",
+      "id": "6613cb944753ce45bad667a7",
+      "type": "live",
+      "web": "https://aryplus.tv/live/6613cb944753ce45bad667a7",
+      "m3u8": "https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/main.m3u8",
+      "probe_status": 200,
+      "hls_ok": true,
+      "head": "#EXTM3U | #EXT-X-VERSION:3 | #EXT-X-INDEPENDENT-SEGMENTS | #EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=448000,CODECS=\"avc1.4d4015,mp4a.40.2\",RESOLUTION=426x240,FRAME-RAT"
+    },
+    {
+      "title": "ARY Musik - Live Stream",
+      "id": "6613cbc54753ce45bad667a9",
+      "type": "live",
+      "web": "https://aryplus.tv/live/6613cbc54753ce45bad667a9",
+      "m3u8": "https://arymusikm.aryzap.com/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8",
+      "probe_status": 200,
+      "hls_ok": true,
+      "head": "#EXTM3U | #EXT-X-VERSION:7 | #EXT-X-INDEPENDENT-SEGMENTS | #EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=364000,CODECS=\"avc1.4d4015,mp4a.40.2\",RESOLUTION=426x240,FRAME-RAT"
+    },
+    {
+      "title": "ARY Zindagi - Live Stream",
+      "id": "6613cb5a4753ce45bad667a5",
+      "type": "live",
+      "web": "https://aryplus.tv/live/6613cb5a4753ce45bad667a5",
+      "m3u8": "https://aryzindagim.aryzap.com/v1/01847acaa0f70b8ed5aa6ed04abe/01847acacfc30b8ed5aa6ed04ac1/main.m3u8",
+      "probe_status": 200,
+      "hls_ok": true,
+      "head": "#EXTM3U | #EXT-X-VERSION:3 | #EXT-X-INDEPENDENT-SEGMENTS | #EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=364000,CODECS=\"avc1.640015,mp4a.40.2\",RESOLUTION=426x240,FRAME-RAT"
+    },
+    {
+      "title": "South Africa vs Bangladesh - ODI Series 2026",
+      "id": "6b0d9801a3f1093abecc16e6",
+      "type": "live-event",
+      "web": "https://aryplus.tv/live/6b0d9801a3f1093abecc16e6",
+      "m3u8": "https://fifam.aryzap.com/v1/0183ea164f0a0b8ed5941a38bc67/018ad63817721ea5578a0267bac7/main.m3u8",
+      "probe_status": 200,
+      "hls_ok": true,
+      "head": "#EXTM3U | #EXT-X-VERSION:4 | #EXT-X-INDEPENDENT-SEGMENTS | #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"audio_0\",NAME=\"audio_FifaDashAudio\",DEFAULT=YES,AUTOSELECT=YES,LANGUAGE=\""
+    }
+  ],
+  "home_series_sample": [],
+  "home_series_count_unique": 0,
+  "menu": [
+    "Exclusive",
+    "Dramas",
+    "Telefilms",
+    "Snips",
+    "Shows",
+    "Streams"
+  ]
+}

@@ -1,0 +1,292 @@
+# Web findings — aryplus.tv
+
+## Pages
+- `https://aryplus.tv/` → 200 len=5095 final=`https://aryplus.tv/`
+- `https://aryplus.tv/live` → 200 len=5095 final=`https://aryplus.tv/live`
+- `https://aryplus.tv/series` → 200 len=5095 final=`https://aryplus.tv/series`
+- `https://aryplus.tv/browse` → 200 len=5095 final=`https://aryplus.tv/browse`
+- `https://aryzap.com/` → 200 len=5095 final=`https://aryplus.tv/`
+- `https://aryzap.com/live` → 200 len=5095 final=`https://aryplus.tv/live`
+
+## Hosts found in assets
+
+- `1fctest.statcounter.com`
+- `a`
+- `ads.stickyadstv.com`
+- `analytics.aryplus.tv`
+- `api.dailymotion.com`
+- `api.my-imcloud.com`
+- `api.pinterest.com`
+- `api.tumblr.com`
+- `apiger.my-imcloud.com`
+- `apiidn.my-imcloud.com`
+- `apiind.my-imcloud.com`
+- `apijpn.my-imcloud.com`
+- `apikr.my-imcloud.com`
+- `apis.google.com`
+- `apisgp.my-imcloud.com`
+- `apiusa.my-imcloud.com`
+- `apps.apple.com`
+- `ary-zap-5b32f.firebaseio.com`
+- `aryplus.tawk.help`
+- `aryplus.tv`
+- `arytech.com`
+- `b.hatena.ne.jp`
+- `be.aryplus.tv`
+- `boce-cdn.my-imcloud.com`
+- `bookmark.hatenaapis.com`
+- `bsky.app`
+- `cdn-gdpr.`
+- `cdn.aryzap.com`
+- `cdn.jsdelivr.net`
+- `cdn.radiantmediatechs.com`
+- `cdn.streamroot.io`
+- `cert.drm.vod-qcloud.com`
+- `cnv6.rich.my-imcloud.com`
+- `connect.mail.ru`
+- `connect.ok.ru`
+- `devv6.rich.my-imcloud.com`
+- `ep1.adtrafficquality.google`
+- `ep2.adtrafficquality.google`
+- `events.im.qcloud.com`
+- `fb.me`
+- `feedback.aryplus.tv`
+- `gab.com`
+- `geo.dailymotion.com`
+- `gerv6.rich.my-imcloud.com`
+- `getpocket.com`
+- `github.com`
+- `idnv6.rich.my-imcloud.com`
+- `images.aryplus.tv`
+- `images.aryzap.com`
+- `indv6.rich.my-imcloud.com`
+- `ipg1.apps.net.pk`
+- `iqonic.desky.support`
+- `jedwatson.github.io`
+- `jpnv6.rich.my-imcloud.com`
+- `js.stripe.com`
+- `krv6.rich.my-imcloud.com`
+- `linkedin.com`
+- `localhost`
+- `localhost:3000`
+- `localhost:9999`
+- `pagead2.googlesyndication.com`
+- `pay.aryplus.tv`
+- `pinterest.com`
+- `play.google.com`
+- `polymer.github.io`
+- `pubads.g.doubleclick.net`
+- `purl.eligrey.com`
+- `push.aryservices.com.pk`
+- `re.aryplus.tv`
+- `reactjs.org`
+- `rec.arylive.com`
+- `rock.mit-license.org`
+- `s0.2mdn.net`
+- `securepubads.g.doubleclick.net`
+- `securetoken.google.com`
+- `service.weibo.com`
+- `sgpv6.rich.my-imcloud.com`
+- `social-plugins.line.me`
+- `social.aryplus.tv`
+- `statcounter.com`
+
+## m3u8 found
+
+- (none in static assets)
+
+## Interesting strings / URLs (sample)
+
+- `/api/v1/`
+- `/api/v2/`
+- `/live/v1/`
+- `/live/v2/`
+- `API_ERROR`
+- `API_K`
+- `API_REFER`
+- `LIVE STREAMING`
+- `analytics.aryplus.tv`
+- `be.aryplus.tv`
+- `cdn.aryzap.com`
+- `dev-fe-cms.aryzap.com`
+- `feedback.aryplus.tv`
+- `http://a/c%20d?a=1&c=3`
+- `http://b.hatena.ne.jp/add?mode=confirm&url=`
+- `http://fb.me/use-check-prop-types`
+- `http://jedwatson.github.io/classnames`
+- `http://localhost`
+- `http://localhost:3000/stripe/create-payment-intent`
+- `http://localhost:3000/stripe/payment-status`
+- `http://localhost:9999`
+- `http://polymer.github.io/AUTHORS.txt`
+- `http://polymer.github.io/CONTRIBUTORS.txt`
+- `http://polymer.github.io/LICENSE.txt`
+- `http://polymer.github.io/PATENTS.txt`
+- `http://purl.eligrey.com/github/classList.js/blob/master/classList.js`
+- `http://rock.mit-license.org`
+- `http://service.weibo.com/share/share.php`
+- `http://url/videoplayback?id=`
+- `http://www.apache.org/licenses/LICENSE-2.0`
+- `http://www.broofa.com`
+- `http://www.instapaper.com/hello2`
+- `https://1fctest.statcounter.com/`
+- `https://a/c%20d?a=1&c=3`
+- `https://ads.stickyadstv.com/user-registering`
+- `https://analytics.aryplus.tv`
+- `https://api.dailymotion.com/video/`
+- `https://api.my-imcloud.com`
+- `https://api.pinterest.com/v1/urls/count.json`
+- `https://api.tumblr.com/v2/share/stats`
+- `https://apiger.my-imcloud.com`
+- `https://apiidn.my-imcloud.com`
+- `https://apiind.my-imcloud.com`
+- `https://apijpn.my-imcloud.com`
+- `https://apikr.my-imcloud.com`
+- `https://apis.google.com/js/api.js`
+- `https://apisgp.my-imcloud.com`
+- `https://apiusa.my-imcloud.com`
+- `https://apps.apple.com/app/id1475260911`
+- `https://apps.apple.com/cy/app/ary-zap/id1475260911`
+- `https://ary-zap-5b32f.firebaseio.com`
+- `https://aryplus.tawk.help/`
+- `https://aryplus.tawk.help/category/billing-payment`
+- `https://aryplus.tawk.help/category/legal-privacy`
+- `https://aryplus.tv`
+- `https://aryplus.tv/sharer/series/`
+- `https://aryplus.tv/shorts/`
+- `https://arytech.com`
+- `https://be.aryplus.tv`
+- `https://be.aryplus.tv/api/cdn/`
+- `https://be.aryplus.tv/api/fav/cda`
+- `https://be.aryplus.tv/api/fav/user/`
+- `https://be.aryplus.tv/api/feedback/create`
+- `https://be.aryplus.tv/api/get-country`
+- `https://be.aryplus.tv/api/search/cast/`
+- `https://be.aryplus.tv/api/series/byCatID/status/pg/`
+- `https://be.aryplus.tv/api/v2/homev2/v2/669f5e353fe1bf91a6a4e273/`
+- `https://be.aryplus.tv/api/v2/member/`
+- `https://be.aryplus.tv/api/v2/memberv2/`
+- `https://be.aryplus.tv/api/v2/watch-history/delete/`
+- `https://be.aryplus.tv/api/v3/drm/fairplay`
+- `https://be.aryplus.tv/api/v3/drm/getFPLicense`
+- `https://be.aryplus.tv/api/v3/drm/getWVLicense`
+- `https://be.aryplus.tv/api/v3/drm/token`
+- `https://boce-cdn.my-imcloud.com/v3/netcheck/getconninfo?`
+- `https://bookmark.hatenaapis.com/count/entry`
+- `https://bsky.app/intent/compose`
+- `https://cdn-gdpr.`
+- `https://cdn.aryzap.com/api/fetcher.php?budleId=aryzap.com`
+- `https://cdn.jsdelivr.net/npm/`
+- `https://cdn.jsdelivr.net/npm/hls.js`
+- `https://cdn.radiantmediatechs.com/rmp/10.2.1/dash/shaka-player.ui.js`
+- `https://cdn.radiantmediatechs.com/rmp/10.2.1/hls/hls.min.js`
+- `https://cdn.radiantmediatechs.com/rmp/10.2.1/rmp-vast/rmp-vast.min.js`
+- `https://cdn.radiantmediatechs.com/rmp/10.2.1/three/three.min.js`
+- `https://cdn.radiantmediatechs.com/rmp/10.2.1/vtt/vtt.min.js`
+- `https://cdn.radiantmediatechs.com/rmp/9.15.2/dash/shaka-player.legacy.js`
+- `https://cdn.radiantmediatechs.com/rmp/9.15.2/dash/shaka-player.ui.js`
+- `https://cdn.radiantmediatechs.com/rmp/9.15.2/hls/hls.legacy.min.js`
+- `https://cdn.radiantmediatechs.com/rmp/9.15.2/hls/hls.min.js`
+- `https://cdn.radiantmediatechs.com/rmp/9.15.2/rmp-vast/rmp-vast.min.js`
+- `https://cdn.radiantmediatechs.com/rmp/9.15.2/three/three.min.js`
+- `https://cdn.radiantmediatechs.com/rmp/9.15.2/vtt/vtt.min.js`
+- `https://cdn.streamroot.io/hlsjs-dna-wrapper/1/stable/hlsjs-dna-wrapper.js`
+- `https://cdn.streamroot.io/shakaplayer-dna-wrapper/1/stable/shakaplayer-dna-wrapper.js`
+- `https://cert.drm.vod-qcloud.com/cert/v1/fa1e8adc0e6ee6586a60700e4024cd19/fairplay.cer`
+- `https://cnv6.rich.my-imcloud.com`
+- `https://connect.mail.ru/share`
+- `https://connect.ok.ru/dk`
+- `https://connect.ok.ru/offer`
+- `https://devv6.rich.my-imcloud.com`
+- `https://ep1.adtrafficquality.google/getconfig/sodar`
+- `https://ep2.adtrafficquality.google/sodar/`
+- `https://events.im.qcloud.com`
+- `https://feedback.aryplus.tv/`
+- `https://fonts.googleapis.com`
+- `https://fonts.googleapis.com/css2?family=Poppins:ital`
+- `https://fonts.googleapis.com/icon?family=Material+Icons`
+- `https://gab.com/compose`
+- `https://geo.dailymotion.com/player/xahry.html?video=`
+- `https://gerv6.rich.my-imcloud.com`
+- `https://getpocket.com/save`
+- `https://github.com/Hacker0x01/react-datepicker`
+- `https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md`
+- `https://github.com/jonathantneal/closest`
+- `https://github.com/orgs/supabase/discussions/45715`
+- `https://github.com/styled-components/styled-components/blob/main/packages/styled-components/src/utils/errors.md#`
+- `https://github.com/supabase/supabase-js/blob/master/packages/core/auth-js/migrations/lockless-coordination.md`
+- `https://github.com/supabase/supabase-js/blob/master/packages/core/realtime-js/migrations/httpsend-server-version.md`
+- `https://github.com/zloirock/core-js`
+
+## API guess hits
+
+- `https://aryplus.tv/api/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://aryplus.tv/api/v1/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://aryplus.tv/api/v2/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://aryplus.tv/live` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://aryplus.tv/live/v1/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://aryplus.tv/live/v2/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://aryplus.tv/series/byCatID/LIVE%20STREAMING/PK` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://aryplus.tv/apps/com.release.arylive` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://aryplus.tv/homev2/v2/669a61e5242f1e89dbc62f88/PK` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://aryplus.tv/_next/data/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://www.aryplus.tv/api/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://www.aryplus.tv/api/v1/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://www.aryplus.tv/api/v2/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://www.aryplus.tv/live` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://www.aryplus.tv/live/v1/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://www.aryplus.tv/live/v2/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://www.aryplus.tv/series/byCatID/LIVE%20STREAMING/PK` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://www.aryplus.tv/apps/com.release.arylive` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://www.aryplus.tv/homev2/v2/669a61e5242f1e89dbc62f88/PK` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://www.aryplus.tv/_next/data/` → 200 json=False m3u=False `<!doctype html> | <html lang="en" data-bs-theme="dark"> |  | <head> |   <meta charset="UTF-8" /> |   <meta name="theme-color" /> |   <meta n`
+- `https://cms.aryplus.tv/api/` → 200 json=False m3u=False `<!DOCTYPE html> | <html lang="en"> |   <head> |     <meta charset="UTF-8" /> |  |     <!-- 🚫 Prevent indexing --> |     <meta name="robots" `
+- `https://cms.aryplus.tv/api/v1/` → 200 json=False m3u=False `<!DOCTYPE html> | <html lang="en"> |   <head> |     <meta charset="UTF-8" /> |  |     <!-- 🚫 Prevent indexing --> |     <meta name="robots" `
+- `https://cms.aryplus.tv/api/v2/` → 200 json=False m3u=False `<!DOCTYPE html> | <html lang="en"> |   <head> |     <meta charset="UTF-8" /> |  |     <!-- 🚫 Prevent indexing --> |     <meta name="robots" `
+- `https://cms.aryplus.tv/live` → 200 json=False m3u=False `<!DOCTYPE html> | <html lang="en"> |   <head> |     <meta charset="UTF-8" /> |  |     <!-- 🚫 Prevent indexing --> |     <meta name="robots" `
+- `https://cms.aryplus.tv/live/v1/` → 200 json=False m3u=False `<!DOCTYPE html> | <html lang="en"> |   <head> |     <meta charset="UTF-8" /> |  |     <!-- 🚫 Prevent indexing --> |     <meta name="robots" `
+- `https://cms.aryplus.tv/live/v2/` → 200 json=False m3u=False `<!DOCTYPE html> | <html lang="en"> |   <head> |     <meta charset="UTF-8" /> |  |     <!-- 🚫 Prevent indexing --> |     <meta name="robots" `
+- `https://cms.aryplus.tv/series/byCatID/LIVE%20STREAMING/PK` → 200 json=False m3u=False `<!DOCTYPE html> | <html lang="en"> |   <head> |     <meta charset="UTF-8" /> |  |     <!-- 🚫 Prevent indexing --> |     <meta name="robots" `
+- `https://cms.aryplus.tv/apps/com.release.arylive` → 200 json=False m3u=False `<!DOCTYPE html> | <html lang="en"> |   <head> |     <meta charset="UTF-8" /> |  |     <!-- 🚫 Prevent indexing --> |     <meta name="robots" `
+- `https://cms.aryplus.tv/homev2/v2/669a61e5242f1e89dbc62f88/PK` → 200 json=False m3u=False `<!DOCTYPE html> | <html lang="en"> |   <head> |     <meta charset="UTF-8" /> |  |     <!-- 🚫 Prevent indexing --> |     <meta name="robots" `
+- `https://cms.aryplus.tv/_next/data/` → 200 json=False m3u=False `<!DOCTYPE html> | <html lang="en"> |   <head> |     <meta charset="UTF-8" /> |  |     <!-- 🚫 Prevent indexing --> |     <meta name="robots" `
+- `https://analytics.aryplus.tv/api/` → 404 json=True m3u=False `{"success":false,"error":{"code":"NOT_FOUND","message":"Cannot GET /api/"},"timestamp":"2026-12-01T10:42:20.862Z"}`
+- `https://analytics.aryplus.tv/api/v1/` → 404 json=True m3u=False `{"success":false,"error":{"code":"NOT_FOUND","message":"Cannot GET /api/v1/"},"timestamp":"2026-12-01T10:42:22.008Z"}`
+- `https://analytics.aryplus.tv/api/v2/` → 404 json=True m3u=False `{"success":false,"error":{"code":"NOT_FOUND","message":"Cannot GET /api/v2/"},"timestamp":"2026-12-01T10:42:23.279Z"}`
+- `https://analytics.aryplus.tv/live` → 404 json=True m3u=False `{"success":false,"error":{"code":"NOT_FOUND","message":"Cannot GET /live"},"timestamp":"2026-12-01T10:42:24.693Z"}`
+- `https://analytics.aryplus.tv/live/v1/` → 404 json=True m3u=False `{"success":false,"error":{"code":"NOT_FOUND","message":"Cannot GET /live/v1/"},"timestamp":"2026-12-01T10:42:26.444Z"}`
+- `https://analytics.aryplus.tv/live/v2/` → 404 json=True m3u=False `{"success":false,"error":{"code":"NOT_FOUND","message":"Cannot GET /live/v2/"},"timestamp":"2026-12-01T10:42:27.711Z"}`
+- `https://analytics.aryplus.tv/series/byCatID/LIVE%20STREAMING/PK` → 404 json=True m3u=False `{"success":false,"error":{"code":"NOT_FOUND","message":"Cannot GET /series/byCatID/LIVE%20STREAMING/PK"},"timestamp":"2026-12-01T10:42:29.00`
+- `https://analytics.aryplus.tv/apps/com.release.arylive` → 404 json=True m3u=False `{"success":false,"error":{"code":"NOT_FOUND","message":"Cannot GET /apps/com.release.arylive"},"timestamp":"2026-12-01T10:42:30.944Z"}`
+- `https://analytics.aryplus.tv/homev2/v2/669a61e5242f1e89dbc62f88/PK` → 404 json=True m3u=False `{"success":false,"error":{"code":"NOT_FOUND","message":"Cannot GET /homev2/v2/669a61e5242f1e89dbc62f88/PK"},"timestamp":"2026-12-01T10:42:32`
+- `https://be.aryplus.tv/api/` → 401 json=True m3u=False `{"message":"Unauthorized Client"}`
+- `https://be.aryplus.tv/api/v1/` → 401 json=True m3u=False `{"message":"Unauthorized Client"}`
+- `https://be.aryplus.tv/api/v2/` → 401 json=True m3u=False `{"message":"Unauthorized Client"}`
+- `https://be.aryplus.tv/live` → 401 json=True m3u=False `{"message":"Unauthorized Client"}`
+- `https://be.aryplus.tv/live/v1/` → 401 json=True m3u=False `{"message":"Unauthorized Client"}`
+- `https://be.aryplus.tv/live/v2/` → 401 json=True m3u=False `{"message":"Unauthorized Client"}`
+- `https://be.aryplus.tv/series/byCatID/LIVE%20STREAMING/PK` → 401 json=True m3u=False `{"message":"Unauthorized Client"}`
+- `https://be.aryplus.tv/apps/com.release.arylive` → 401 json=True m3u=False `{"message":"Unauthorized Client"}`
+- `https://be.aryplus.tv/homev2/v2/669a61e5242f1e89dbc62f88/PK` → 401 json=True m3u=False `{"message":"Unauthorized Client"}`
+- `https://be.aryplus.tv/_next/data/` → 401 json=True m3u=False `{"message":"Unauthorized Client"}`
+- `https://cdn.aryzap.com/api/` → 403 json=False m3u=False ` | `
+- `https://re.aryplus.tv/api/` → 401 json=True m3u=False `{"error":"Missing API key"} | `
+- `https://re.aryplus.tv/api/v1/` → 401 json=True m3u=False `{"error":"Missing API key"} | `
+- `https://re.aryplus.tv/api/v2/` → 401 json=True m3u=False `{"error":"Missing API key"} | `
+- `https://re.aryplus.tv/live` → 401 json=True m3u=False `{"error":"Missing API key"} | `
+- `https://re.aryplus.tv/live/v1/` → 401 json=True m3u=False `{"error":"Missing API key"} | `
+- `https://re.aryplus.tv/live/v2/` → 401 json=True m3u=False `{"error":"Missing API key"} | `
+- `https://re.aryplus.tv/series/byCatID/LIVE%20STREAMING/PK` → 401 json=True m3u=False `{"error":"Missing API key"} | `
+- `https://re.aryplus.tv/apps/com.release.arylive` → 401 json=True m3u=False `{"error":"Missing API key"} | `
+- `https://re.aryplus.tv/homev2/v2/669a61e5242f1e89dbc62f88/PK` → 401 json=True m3u=False `{"error":"Missing API key"} | `
+- `https://re.aryplus.tv/_next/data/` → 401 json=True m3u=False `{"error":"Missing API key"} | `
+
+## Live path links from HTML
+
+- (none in first HTML shell)
+
+## Series path links from HTML
+
+- (none in first HTML shell)
+
+Raw: `WEB_ARYPLUS_FINDINGS.json`

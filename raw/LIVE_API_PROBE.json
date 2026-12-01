@@ -1,0 +1,804 @@
+{
+  "bases": {
+    "https://api.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/v1/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/v2/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://cms.aryplus.tv/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 627,
+      "head": "<!DOCTYPE html> | <html lang=\"en\"> |   <head> |     <meta charset=\"UTF-8\" /> |  |     <!-- \ud83d\udeab Prevent indexing --> |     <meta name=\"robots\" content=\"noindex, nofollow, noarchive, nosnippet\" /> |     <meta name=\"googlebot\" content=\"noindex, nofollow\" /> |  |     <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.",
+      "is_m3u": false,
+      "err": null
+    },
+    "https://backend.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://app.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://app.aryplus.tv/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://prod-api.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://gateway.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryzap.com/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://cms.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error timed out>"
+    },
+    "https://re.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://ads.aryzap.com/": {
+      "ok": false,
+      "status": 503,
+      "ct": "text/html",
+      "len": 564,
+      "head": "<html>\r | <head><title>503 Service Temporarily Unavailable</title></head>\r | <body>\r | <center><h1>503 Service Temporarily Unavailable</h1></center>\r | </body>\r | </html>\r | <!-- a padding to disable MSIE and Chr",
+      "is_m3u": false,
+      "err": "HTTP 503"
+    },
+    "https://aryplus.tv/api/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 5095,
+      "head": "<!doctype html> | <html lang=\"en\" data-bs-theme=\"dark\"> |  | <head> |   <meta charset=\"UTF-8\" /> |   <meta name=\"theme-color\" /> |   <meta name=\"apple-mobile-web-app-status-bar-style\" /> |   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> |   <!-- no index  --> |   <meta name=\"robots\" content=\"index,follow\" /",
+      "is_m3u": false,
+      "err": null
+    },
+    "https://aryzap.com/api/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 5095,
+      "head": "<!doctype html> | <html lang=\"en\" data-bs-theme=\"dark\"> |  | <head> |   <meta charset=\"UTF-8\" /> |   <meta name=\"theme-color\" /> |   <meta name=\"apple-mobile-web-app-status-bar-style\" /> |   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> |   <!-- no index  --> |   <meta name=\"robots\" content=\"index,follow\" /",
+      "is_m3u": false,
+      "err": null
+    }
+  },
+  "apps_config": {
+    "https://api.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/api/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/v1/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/v1/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/v2/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/v2/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://cms.aryplus.tv/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 627,
+      "head": "<!DOCTYPE html> | <html lang=\"en\"> |   <head> |     <meta charset=\"UTF-8\" /> |  |     <!-- \ud83d\udeab Prevent indexing --> |     <meta name=\"robots\" content=\"noindex, nofollow, noarchive, nosnippet\" /> |     <meta name=\"googlebot\" content=\"noindex, nofollow\" /> |  |     <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.",
+      "is_m3u": false,
+      "err": null
+    },
+    "https://cms.aryplus.tv/builder": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 627,
+      "head": "<!DOCTYPE html> | <html lang=\"en\"> |   <head> |     <meta charset=\"UTF-8\" /> |  |     <!-- \ud83d\udeab Prevent indexing --> |     <meta name=\"robots\" content=\"noindex, nofollow, noarchive, nosnippet\" /> |     <meta name=\"googlebot\" content=\"noindex, nofollow\" /> |  |     <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.",
+      "is_m3u": false,
+      "err": null
+    },
+    "https://backend.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://backend.aryplus.tv/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://app.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://app.aryplus.tv/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://app.aryplus.tv/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://app.aryplus.tv/api/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://prod-api.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://prod-api.aryplus.tv/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://gateway.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://gateway.aryplus.tv/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryzap.com/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryzap.com/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryzap.com/api/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://cms.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error timed out>"
+    },
+    "https://cms.aryzap.com/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error timed out>"
+    },
+    "https://re.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://re.aryzap.com/builder": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://ads.aryzap.com/": {
+      "ok": false,
+      "status": 503,
+      "ct": "text/html",
+      "len": 564,
+      "head": "<html>\r | <head><title>503 Service Temporarily Unavailable</title></head>\r | <body>\r | <center><h1>503 Service Temporarily Unavailable</h1></center>\r | </body>\r | </html>\r | <!-- a padding to disable MSIE and Chr",
+      "is_m3u": false,
+      "err": "HTTP 503"
+    },
+    "https://ads.aryzap.com/builder": {
+      "ok": false,
+      "status": 503,
+      "ct": "text/html",
+      "len": 564,
+      "head": "<html>\r | <head><title>503 Service Temporarily Unavailable</title></head>\r | <body>\r | <center><h1>503 Service Temporarily Unavailable</h1></center>\r | </body>\r | </html>\r | <!-- a padding to disable MSIE and Chr",
+      "is_m3u": false,
+      "err": "HTTP 503"
+    },
+    "https://aryplus.tv/api/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 5095,
+      "head": "<!doctype html> | <html lang=\"en\" data-bs-theme=\"dark\"> |  | <head> |   <meta charset=\"UTF-8\" /> |   <meta name=\"theme-color\" /> |   <meta name=\"apple-mobile-web-app-status-bar-style\" /> |   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> |   <!-- no index  --> |   <meta name=\"robots\" content=\"index,follow\" /",
+      "is_m3u": false,
+      "err": null
+    },
+    "https://aryplus.tv/api/builder": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 5095,
+      "head": "<!doctype html> | <html lang=\"en\" data-bs-theme=\"dark\"> |  | <head> |   <meta charset=\"UTF-8\" /> |   <meta name=\"theme-color\" /> |   <meta name=\"apple-mobile-web-app-status-bar-style\" /> |   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> |   <!-- no index  --> |   <meta name=\"robots\" content=\"index,follow\" /",
+      "is_m3u": false,
+      "err": null
+    },
+    "https://aryzap.com/api/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 5095,
+      "head": "<!doctype html> | <html lang=\"en\" data-bs-theme=\"dark\"> |  | <head> |   <meta charset=\"UTF-8\" /> |   <meta name=\"theme-color\" /> |   <meta name=\"apple-mobile-web-app-status-bar-style\" /> |   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> |   <!-- no index  --> |   <meta name=\"robots\" content=\"index,follow\" /",
+      "is_m3u": false,
+      "err": null
+    },
+    "https://aryzap.com/api/builder": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 5095,
+      "head": "<!doctype html> | <html lang=\"en\" data-bs-theme=\"dark\"> |  | <head> |   <meta charset=\"UTF-8\" /> |   <meta name=\"theme-color\" /> |   <meta name=\"apple-mobile-web-app-status-bar-style\" /> |   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> |   <!-- no index  --> |   <meta name=\"robots\" content=\"index,follow\" /",
+      "is_m3u": false,
+      "err": null
+    }
+  },
+  "live_cat": {
+    "https://api.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/v1/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/v2/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://cms.aryplus.tv/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 627,
+      "head": "<!DOCTYPE html> | <html lang=\"en\"> |   <head> |     <meta charset=\"UTF-8\" /> |  |     <!-- \ud83d\udeab Prevent indexing --> |     <meta name=\"robots\" content=\"noindex, nofollow, noarchive, nosnippet\" /> |     <meta name=\"googlebot\" content=\"noindex, nofollow\" /> |  |     <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.",
+      "is_m3u": false,
+      "err": null
+    },
+    "https://backend.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://app.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://app.aryplus.tv/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://prod-api.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://gateway.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryzap.com/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://cms.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error timed out>"
+    },
+    "https://re.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://ads.aryzap.com/": {
+      "ok": false,
+      "status": 503,
+      "ct": "text/html",
+      "len": 564,
+      "head": "<html>\r | <head><title>503 Service Temporarily Unavailable</title></head>\r | <body>\r | <center><h1>503 Service Temporarily Unavailable</h1></center>\r | </body>\r | </html>\r | <!-- a padding to disable MSIE and Chr",
+      "is_m3u": false,
+      "err": "HTTP 503"
+    },
+    "https://aryplus.tv/api/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 5095,
+      "head": "<!doctype html> | <html lang=\"en\" data-bs-theme=\"dark\"> |  | <head> |   <meta charset=\"UTF-8\" /> |   <meta name=\"theme-color\" /> |   <meta name=\"apple-mobile-web-app-status-bar-style\" /> |   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> |   <!-- no index  --> |   <meta name=\"robots\" content=\"index,follow\" /",
+      "is_m3u": false,
+      "err": null
+    },
+    "https://aryzap.com/api/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 5095,
+      "head": "<!doctype html> | <html lang=\"en\" data-bs-theme=\"dark\"> |  | <head> |   <meta charset=\"UTF-8\" /> |   <meta name=\"theme-color\" /> |   <meta name=\"apple-mobile-web-app-status-bar-style\" /> |   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> |   <!-- no index  --> |   <meta name=\"robots\" content=\"index,follow\" /",
+      "is_m3u": false,
+      "err": null
+    }
+  },
+  "live_media": {
+    "https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/main.m3u8": {
+      "ok": true,
+      "status": 200,
+      "ct": "application/vnd.apple.mpegurl",
+      "len": 809,
+      "head": "#EXTM3U | #EXT-X-VERSION:3 | #EXT-X-INDEPENDENT-SEGMENTS | #EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=2448000,CODECS=\"avc1.4d4028,mp4a.40.2\",RESOLUTION=1920x1080,FRAME-RATE=25.000 | ARYNewsH264_1080p.m3u8?isSubM3u8=1 | #EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=1848000,CODECS=\"avc1.4d401f,mp4a.40.2\",RESOLUTION=12",
+      "is_m3u": true,
+      "err": null
+    },
+    "https://7rgnwbg2npl8-hls-push.5centscdn.com/mp4/encoding/final%20high%20res/ZAP%20HIGH%20RES_Encoding.mp4/playlist.m3u8": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for '7rgnwbg2npl8-hls-push.5centscdn.com'. (_ssl.c:1010)>"
+    },
+    "https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8": {
+      "ok": false,
+      "status": 403,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "HTTP 403"
+    }
+  },
+  "home": {
+    "https://api.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/v1/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryplus.tv/v2/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://cms.aryplus.tv/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 627,
+      "head": "<!DOCTYPE html> | <html lang=\"en\"> |   <head> |     <meta charset=\"UTF-8\" /> |  |     <!-- \ud83d\udeab Prevent indexing --> |     <meta name=\"robots\" content=\"noindex, nofollow, noarchive, nosnippet\" /> |     <meta name=\"googlebot\" content=\"noindex, nofollow\" /> |  |     <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.",
+      "is_m3u": false,
+      "err": null
+    },
+    "https://backend.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://app.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://app.aryplus.tv/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://prod-api.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://gateway.aryplus.tv/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://api.aryzap.com/api/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://cms.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error timed out>"
+    },
+    "https://re.aryzap.com/": {
+      "ok": false,
+      "status": null,
+      "ct": null,
+      "len": 0,
+      "head": "",
+      "is_m3u": false,
+      "err": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://ads.aryzap.com/": {
+      "ok": false,
+      "status": 503,
+      "ct": "text/html",
+      "len": 564,
+      "head": "<html>\r | <head><title>503 Service Temporarily Unavailable</title></head>\r | <body>\r | <center><h1>503 Service Temporarily Unavailable</h1></center>\r | </body>\r | </html>\r | <!-- a padding to disable MSIE and Chr",
+      "is_m3u": false,
+      "err": "HTTP 503"
+    },
+    "https://aryplus.tv/api/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 5095,
+      "head": "<!doctype html> | <html lang=\"en\" data-bs-theme=\"dark\"> |  | <head> |   <meta charset=\"UTF-8\" /> |   <meta name=\"theme-color\" /> |   <meta name=\"apple-mobile-web-app-status-bar-style\" /> |   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> |   <!-- no index  --> |   <meta name=\"robots\" content=\"index,follow\" /",
+      "is_m3u": false,
+      "err": null
+    },
+    "https://aryzap.com/api/": {
+      "ok": true,
+      "status": 200,
+      "ct": "text/html",
+      "len": 5095,
+      "head": "<!doctype html> | <html lang=\"en\" data-bs-theme=\"dark\"> |  | <head> |   <meta charset=\"UTF-8\" /> |   <meta name=\"theme-color\" /> |   <meta name=\"apple-mobile-web-app-status-bar-style\" /> |   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> |   <!-- no index  --> |   <meta name=\"robots\" content=\"index,follow\" /",
+      "is_m3u": false,
+      "err": null
+    }
+  }
+}

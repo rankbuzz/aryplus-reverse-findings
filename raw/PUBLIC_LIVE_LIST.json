@@ -1,0 +1,219 @@
+{
+  "live_hls_status": {
+    "ARY News (sample HLS)": {
+      "url": "https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/main.m3u8",
+      "status": 200,
+      "ct": "application/vnd.apple.mpegurl",
+      "m3u": true,
+      "head": "#EXTM3U | #EXT-X-VERSION:3 | #EXT-X-INDEPENDENT-SEGMENTS | #EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=2448000,CODECS=\"avc1.4d4028,mp4a.40.2\",RESOLUTION=1920x1080,FRAME-RATE=25.000 | ARYNewsH"
+    },
+    "APK fallback sample (5centscdn)": {
+      "url": "https://7rgnwbg2npl8-hls-push.5centscdn.com/mp4/encoding/final%20high%20res/ZAP%20HIGH%20RES_Encoding.mp4/playlist.m3u8",
+      "status": null,
+      "ct": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for '7rgnwbg2npl8-hls-push.5centscdn.com'. (_ssl.c:1010)>",
+      "m3u": false,
+      "head": ""
+    }
+  },
+  "live_hosts": {
+    "https://arynewsm.aryzap.com/": {
+      "status": 404,
+      "ct": null,
+      "err_or_len": null
+    },
+    "https://arydigital.aryzap.com/": {
+      "status": 403,
+      "ct": null,
+      "err_or_len": null
+    },
+    "https://aryqtv.aryzap.com/": {
+      "status": 403,
+      "ct": null,
+      "err_or_len": null
+    },
+    "https://arymusik.aryzap.com/": {
+      "status": 403,
+      "ct": null,
+      "err_or_len": null
+    },
+    "https://aryzindagi.aryzap.com/": {
+      "status": 403,
+      "ct": null,
+      "err_or_len": null
+    },
+    "https://asports.aryzap.com/": {
+      "status": null,
+      "ct": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "err_or_len": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    "https://a-sports.aryzap.com/": {
+      "status": null,
+      "ct": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "err_or_len": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    }
+  },
+  "pages": {
+    "https://aryplus.tv/": {
+      "status": 200,
+      "len": 5095,
+      "n_links": 16,
+      "n_paths": 4
+    },
+    "https://aryplus.tv/live": {
+      "status": 200,
+      "len": 5095,
+      "n_links": 16,
+      "n_paths": 4
+    },
+    "https://aryplus.tv/series": {
+      "status": 200,
+      "len": 5095,
+      "n_links": 16,
+      "n_paths": 4
+    },
+    "https://aryzap.com/": {
+      "status": 200,
+      "len": 5095,
+      "n_links": 16,
+      "n_paths": 4
+    },
+    "https://aryzap.com/live": {
+      "status": 200,
+      "len": 5095,
+      "n_links": 16,
+      "n_paths": 4
+    }
+  },
+  "page_links": {
+    "https://aryplus.tv/": {
+      "abs": [
+        "https://aryplus.tv",
+        "https://c.statcounter.com/12188455/0/0418e494/1/",
+        "https://cdn.radiantmediatechs.com/rmp/10.2.1/js/rmp.min.js",
+        "https://cdn.radiantmediatechs.com/rmp/9.15.2/js/rmp.min.js",
+        "https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v14.0&appId=419797072108720&autoLogAppEvents=1&id=refresh",
+        "https://fonts.googleapis.com",
+        "https://fonts.googleapis.com/css2?family=Poppins:ital",
+        "https://fonts.googleapis.com/icon?family=Material",
+        "https://fonts.gstatic.com",
+        "https://fundingchoicesmessages.google.com/i/pub-4204861465694749?ers=1",
+        "https://images.aryplus.tv/images/fimage.webp",
+        "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+        "https://statcounter.com/",
+        "https://unpkg.com/ionicons",
+        "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1",
+        "https://www.statcounter.com/counter/counter.js"
+      ],
+      "paths": [
+        "/assets/index-dCnELP71.css",
+        "/favicon.ico",
+        "/vendor/font-awesome/css/all.min.css",
+        "/vendor/iconly/css/style.css"
+      ]
+    },
+    "https://aryplus.tv/live": {
+      "abs": [
+        "https://aryplus.tv",
+        "https://c.statcounter.com/12188455/0/0418e494/1/",
+        "https://cdn.radiantmediatechs.com/rmp/10.2.1/js/rmp.min.js",
+        "https://cdn.radiantmediatechs.com/rmp/9.15.2/js/rmp.min.js",
+        "https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v14.0&appId=419797072108720&autoLogAppEvents=1&id=refresh",
+        "https://fonts.googleapis.com",
+        "https://fonts.googleapis.com/css2?family=Poppins:ital",
+        "https://fonts.googleapis.com/icon?family=Material",
+        "https://fonts.gstatic.com",
+        "https://fundingchoicesmessages.google.com/i/pub-4204861465694749?ers=1",
+        "https://images.aryplus.tv/images/fimage.webp",
+        "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+        "https://statcounter.com/",
+        "https://unpkg.com/ionicons",
+        "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1",
+        "https://www.statcounter.com/counter/counter.js"
+      ],
+      "paths": [
+        "/assets/index-dCnELP71.css",
+        "/favicon.ico",
+        "/vendor/font-awesome/css/all.min.css",
+        "/vendor/iconly/css/style.css"
+      ]
+    },
+    "https://aryplus.tv/series": {
+      "abs": [
+        "https://aryplus.tv",
+        "https://c.statcounter.com/12188455/0/0418e494/1/",
+        "https://cdn.radiantmediatechs.com/rmp/10.2.1/js/rmp.min.js",
+        "https://cdn.radiantmediatechs.com/rmp/9.15.2/js/rmp.min.js",
+        "https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v14.0&appId=419797072108720&autoLogAppEvents=1&id=refresh",
+        "https://fonts.googleapis.com",
+        "https://fonts.googleapis.com/css2?family=Poppins:ital",
+        "https://fonts.googleapis.com/icon?family=Material",
+        "https://fonts.gstatic.com",
+        "https://fundingchoicesmessages.google.com/i/pub-4204861465694749?ers=1",
+        "https://images.aryplus.tv/images/fimage.webp",
+        "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+        "https://statcounter.com/",
+        "https://unpkg.com/ionicons",
+        "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1",
+        "https://www.statcounter.com/counter/counter.js"
+      ],
+      "paths": [
+        "/assets/index-dCnELP71.css",
+        "/favicon.ico",
+        "/vendor/font-awesome/css/all.min.css",
+        "/vendor/iconly/css/style.css"
+      ]
+    },
+    "https://aryzap.com/": {
+      "abs": [
+        "https://aryplus.tv",
+        "https://c.statcounter.com/12188455/0/0418e494/1/",
+        "https://cdn.radiantmediatechs.com/rmp/10.2.1/js/rmp.min.js",
+        "https://cdn.radiantmediatechs.com/rmp/9.15.2/js/rmp.min.js",
+        "https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v14.0&appId=419797072108720&autoLogAppEvents=1&id=refresh",
+        "https://fonts.googleapis.com",
+        "https://fonts.googleapis.com/css2?family=Poppins:ital",
+        "https://fonts.googleapis.com/icon?family=Material",
+        "https://fonts.gstatic.com",
+        "https://fundingchoicesmessages.google.com/i/pub-4204861465694749?ers=1",
+        "https://images.aryplus.tv/images/fimage.webp",
+        "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+        "https://statcounter.com/",
+        "https://unpkg.com/ionicons",
+        "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1",
+        "https://www.statcounter.com/counter/counter.js"
+      ],
+      "paths": [
+        "/assets/index-dCnELP71.css",
+        "/favicon.ico",
+        "/vendor/font-awesome/css/all.min.css",
+        "/vendor/iconly/css/style.css"
+      ]
+    },
+    "https://aryzap.com/live": {
+      "abs": [
+        "https://aryplus.tv",
+        "https://c.statcounter.com/12188455/0/0418e494/1/",
+        "https://cdn.radiantmediatechs.com/rmp/10.2.1/js/rmp.min.js",
+        "https://cdn.radiantmediatechs.com/rmp/9.15.2/js/rmp.min.js",
+        "https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v14.0&appId=419797072108720&autoLogAppEvents=1&id=refresh",
+        "https://fonts.googleapis.com",
+        "https://fonts.googleapis.com/css2?family=Poppins:ital",
+        "https://fonts.googleapis.com/icon?family=Material",
+        "https://fonts.gstatic.com",
+        "https://fundingchoicesmessages.google.com/i/pub-4204861465694749?ers=1",
+        "https://images.aryplus.tv/images/fimage.webp",
+        "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+        "https://statcounter.com/",
+        "https://unpkg.com/ionicons",
+        "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1",
+        "https://www.statcounter.com/counter/counter.js"
+      ],
+      "paths": [
+        "/assets/index-dCnELP71.css",
+        "/favicon.ico",
+        "/vendor/font-awesome/css/all.min.css",
+        "/vendor/iconly/css/style.css"
+      ]
+    }
+  }
+}
